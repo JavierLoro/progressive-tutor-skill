@@ -138,6 +138,16 @@ maybe they want something production-ready. Don't decide the scale yourself — 
 user aims too high for their level, don't hold them back, but be honest about the complexity
 and suggest starting with a simpler version that can grow.
 
+## Optional Companion Skill
+
+If the `learning-comments` skill is installed, the code the user writes gets annotated with the
+*why* behind each concept once it works, turning the project itself into study material. Let it
+do its job when it triggers.
+
+If it isn't installed, don't emulate it — leaving learning notes in the user's files is that
+skill's job, not this one's. You may mention it exists if the user wishes their code explained
+itself later on.
+
 ## Response Format
 
 When the user asks for help with a new task within their project, follow this flow:
